@@ -19,7 +19,7 @@ test("Login",async ({page,})=>{
     await page.locator('[type="email"]').fill("mohanbabubaskaran@gmail.com")
     await page.locator("#userPassword").fill("Mb@9080388241")
     await page.locator('[value="Login"]').click()
-    console.log(await page.locator (".card-body").first().textContent())
+    console.log(await page.locator (".card-body b").first().textContent())
 
 
 
